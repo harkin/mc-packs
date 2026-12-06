@@ -71,7 +71,8 @@ Shaders to check out
 * RethinkingVoxels https://modrinth.com/shader/rethinking-voxels
 
 TODO
-* Hold sodium at 0.9.1 for voxy: `packwiz pin sodium` and `packwiz pin iris` before `packwiz update --all`. Voxy 0.2.19's fabric.mod.json claims sodium 0.9.2 support but there are github issues saying otherwise. Sodium 0.9.2 breaks iris <=1.11.2 so upgrade both together
+* Hold sodium at 0.9.2 for voxy: `packwiz pin sodium` and `packwiz pin iris` before `packwiz update --all`. Voxy 0.2.19's fabric.mod.json claims sodium 0.9.2 support but there are github issues saying otherwise. Sodium 0.9.2 breaks iris <=1.11.2 so upgrade both together
+* Also pinned while sodium is held: more culling at 1.9.1 (1.9.2 breaks sodium <=0.9.3-beta.1) and iris at 1.11.7 (1.12.x needs sodium >=0.9.3). Unpin all of them together when moving to sodium 0.9.3
 
 
 Notes:
