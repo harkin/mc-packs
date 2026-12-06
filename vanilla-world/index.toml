@@ -131,6 +131,11 @@ hash = "4bc1401ec00b426192f914b07ffacef5ea6c466da7c9a8520aa9820cc5a517db"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
+metafile = true
+
+[[files]]
 file = "mods/minihud.pw.toml"
 hash = "87fd5535ecca439986738ba91249b94d7a264a28753c5af75ca384f26c4526f8"
 metafile = true
@@ -142,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
+hash = "305bae25f79cb0077a19374b9c0f1c3fa4e7b851aad8cbea3a40bf52ce69f9ad"
 metafile = true
 
 [[files]]
