@@ -44,7 +44,6 @@ FABRIC_MODS_I_LIKE = [
   { name: "jade", host: :mr },
   { name: "leaves-be-gone", host: :mr },
   { name: "minihud", host: :mr },
-  { name: "modmenu", host: :mr },
   { name: "mouse-tweaks", host: :mr },
   { name: "roughly-enough-items", host: :mr },
   { name: "servux", host: :mr },

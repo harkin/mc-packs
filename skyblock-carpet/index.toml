@@ -180,11 +180,6 @@ hash = "22b9d98faa17959d8696ef18e2a6ae5fef95ab940f03f59e465bb16aa63ebee5"
 metafile = true
 
 [[files]]
-file = "mods/modmenu.pw.toml"
-hash = "07114208e332aa5fbc3e7144c2bac58ea74e50d4eaeac2b6c6cc5c41286bb335"
-metafile = true
-
-[[files]]
 file = "mods/moreculling.pw.toml"
 hash = "dbb344ad3e49c36d167fa05b6c5f674794306b1727220e8720d767264aee497f"
 metafile = true
@@ -212,11 +207,6 @@ metafile = true
 [[files]]
 file = "mods/particle-core.pw.toml"
 hash = "f17ba81d0008c26ff86a1e8bb97586ac703b07ecd52412bdda26bd335ef7f000"
-metafile = true
-
-[[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "de46918876de129bf08aa27420ec9b99b373dbccac7acaebd82e46b4c28836b5"
 metafile = true
 
 [[files]]
